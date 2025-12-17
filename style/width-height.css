@@ -1,0 +1,18 @@
+p{
+    background-color: blue;
+}
+
+.normal{
+    height: 100px;
+    width: 150px;
+}
+
+.minimal{
+    min-height: 100px;
+    width: 150px;
+}
+
+.maximum{
+    max-height: 100px;
+    width: 150px;
+}
